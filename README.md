@@ -1,7 +1,5 @@
 # News Sentiment Impact Score for Indian Stocks
 
-![Project Banner](assets/images/banner.png)
-
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Machine Learning](https://img.shields.io/badge/ML-Sentiment--Analysis-green.svg)](https://scikit-learn.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -127,3 +125,4 @@ impact-score-news-indian-stocks/
 - **Vignesh** - [GitHub](https://github.com/vignesh) | [LinkedIn](https://linkedin.com/in/vignesh)
 
 License: [MIT](LICENSE)
+
